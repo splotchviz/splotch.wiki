@@ -10,8 +10,7 @@ INSTALLATION
 
 RUNNING SPLOTCH
 
-* In order to run Splotch on your data, you have to give it a proper [[parameter file | Parameter File Description]].
-* To run:
+In order to run Splotch on your data, you have to give it a proper [[parameter file | Parameter File Description]]. To run:
 
 `./Splotch5-yoursystem splotch_tab_100M.par` (serial or OpenMP)
 
