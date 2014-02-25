@@ -75,7 +75,7 @@ if (simtype==2 or simtype==4) i.e. only for Gadget files
   **color_fac<n>** (float, default=1):
     factor to multiply color with
 
-  **intensity_label<n>** = (string, default="XXXX"):
+  **intensity_label<n>** (string, default="XXXX"):
     label for block that contains particle intensity
 
   **intensity_present<n>** (integer):
@@ -180,7 +180,7 @@ define z-coordinate range of particles to be visualized
     4: by size
   
 
-visualization properties for particles of type <n>:
+visualization properties for particles of type <n> :
 
 **color_log<n>** (bool, default=true):
   if true, apply the log10() function to the physical quantity
