@@ -10,7 +10,8 @@ INSTALLATION
 
 RUNNING SPLOTCH
 
-* In order to run Splotch on your data, you have to give it a proper [[parameter file | Parameter File Description]]
+* In order to run Splotch on your data, you have to give it a proper [[parameter file | Parameter File Description]].
+* To run:
 
-> ./Splotch5-yoursystem splotch_tab_100M.par (serial or OpenMP)
-> mpirun -np N ./Splotch5-yoursystem splotch_tab.par (MPI, N being the number of processors... Instead of mpirun you may have mpiexec, poe, aprun etc, depending on the system)
+\> ./Splotch5-yoursystem splotch_tab_100M.par (serial or OpenMP)
+\> mpirun -np N ./Splotch5-yoursystem splotch_tab.par (MPI, N being the number of processors... Instead of mpirun you may have mpiexec, poe, aprun etc, depending on the system)
