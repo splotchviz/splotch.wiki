@@ -18,7 +18,33 @@
     11: Tipsy
     13: Ramses
 
-if (simtype==2 or simtype==4) i.e. only for Gadget files
+ **swap_endian** (bool, defaul=false):
+  if true, values read from binary input files are byte-swapped directly
+  after reading
+
+
+if (simtype==0,1,5)  i.e. only for binary files
+
+  **num_columns** (integer):
+    number of columns (case simtype = 0, i.e. tabular)
+
+  **num_blocks** (integer):
+    number of blocks  (case simtype = 0/5, i.e. blocks)
+
+ number of column/block containing the following particle property:
+ (-1 means that this property is missing in the input file or it is not to be read)
+
+    x (integer): index of the x-coordinate
+    y (integer): index of the y-coordinate
+    z (integer): index of the z-coordinate
+    r (integer): index of the smoothing length
+    I (integer): index of the intensity
+
+endif
+
+### Parameters for Gadget files
+
+if (simtype==2 or simtype==4)  
 
 **interpolation_mode** (integer, default=0):
     Only relevant for animations
@@ -82,30 +108,8 @@ if (simtype==2 or simtype==4) i.e. only for Gadget files
     bit-coded 2^ptype for which types this block contains data
 
 endif
-
- **swap_endian** (bool, defaul=false):
-  if true, values read from binary input files are byte-swapped directly
-  after reading
-
-
-if (simtype==0,1,5)  i.e. only for binary files
-
-  **num_columns** (integer):
-    number of columns (case simtype = 0, i.e. tabular)
-
-  **num_blocks** (integer):
-    number of blocks  (case simtype = 0/5, i.e. blocks)
-
- number of column/block containing the following particle property:
- (-1 means that this property is missing in the input file or it is not to be read)
-
-    x (integer): index of the x-coordinate
-    y (integer): index of the y-coordinate
-    z (integer): index of the z-coordinate
-    r (integer): index of the smoothing length
-    I (integer): index of the intensity
-
- if color_is_vector, the following properties correspond to RGB color of the particle
+ 
+if color_is_vector, the following properties correspond to RGB color of the particle
 
     C1 (integer): index of the R component
     C2 (integer): index of the G component
