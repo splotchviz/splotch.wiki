@@ -13,3 +13,4 @@ The main related publications, the up-to-date splotch source code release and a 
 
 * [[High-performance astrophysical visualization using Splotch | http://arxiv.org/abs/1004.1302]]
 * [[Splotch: Visualizing Cosmological Simulations | http://arxiv.org/abs/0807.1742]]
+* [[GPU Accelerated Particle Visualization with Splotch | http://arxiv.org/abs/1309.1114]]
