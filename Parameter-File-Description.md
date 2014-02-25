@@ -18,9 +18,9 @@
     11: Tipsy
     13: Ramses
 
-if (simtype==2 or simtype==4) (i.e. only for Gadget files)
+if (simtype==2 or simtype==4) i.e. only for Gadget files
 
-  **interpolation_mode** (integer, default=0):
+**interpolation_mode** (integer, default=0):
     Only relevant for animations
 
     0: no interpolation between files
@@ -28,7 +28,7 @@ if (simtype==2 or simtype==4) (i.e. only for Gadget files)
     2: higher order interpolation
 
   **ptypes** (integer):
-    number of different particle types (default: 1)
+    number of different particle types (default=1)
 
   **numfiles** (integer, default=1):
     number of files containing one data set
@@ -39,7 +39,7 @@ if (simtype==2 or simtype==4) (i.e. only for Gadget files)
 
   if (interpolation_mode>0)
 
-    **id_label** (string):
+  **id_label** (string):
       label for the block containing the particle IDs
 
   endif
@@ -52,10 +52,10 @@ if (simtype==2 or simtype==4) (i.e. only for Gadget files)
 
   if (size_fix<n> == 0)
 
-    **size_label<n>** (string):
+  **size_label<n>** (string):
       name of the quantity to use for particle size (HSML is a good choice)
 
-    **size_present<n>** (integer):
+  **size_present<n>** (integer):
       bit-coded 2^ptype for which types this block contains data
 
   endif
@@ -127,26 +127,26 @@ if (simtype==0,1,5) (i.e. only for binary files)
 **projection** (bool, default=true):
   enables perspective projection
 
-**geometry_file** (string, default=""):
+**geometry_file** (string, default=" "):
   name of the geometry file, if any
 
-if (geometry_file!="")
+if (geometry_file!=" ")
 
-  **geometry_start** (integer, default=0):
+**geometry_start** (integer, default=0):
     first line in the geometry file that should be used
 
-  **geometry_incr** (integer, default=1):
+**geometry_incr** (integer, default=1):
     distance of two consecutive lines to be used
 
 else
 
-  **camera_{xyz}** (double):
+**camera_{xyz}** (double):
     X/Y/Z-coordinate of the camera
 
-  **lookat_{xyz}** (double):
+**lookat_{xyz}** (double):
     X/Y/Z-coordinate of the look-at point
 
-  **sky_{xyz}** (double):
+**sky_{xyz}** (double):
     X/Y/Z-coordinate of the sky vector
 
 endif
@@ -171,11 +171,16 @@ define z-coordinate range of particles to be visualized
 **a_eq_e** (bool, default=true):
   condition A = E in the radiative transfer equation
 
-**sort_type** (integer, default=0):
-  0: nosort, 1: by z, 2: by value, 3: by reversed value, 4: by size
-  (sorting only makes a difference if a_eq_t==false)
+**sort_type** (integer, default=0): sorting only makes a difference if a_eq_t==false
 
-_visualization properties for particles of type <n>:_
+    0: nosort 
+    1: by z 
+    2: by value 
+    3: by reversed value 
+    4: by size
+  
+
+visualization properties for particles of type <n>:
 
 **color_log<n>** (bool, default=true):
   if true, apply the log10() function to the physical quantity
