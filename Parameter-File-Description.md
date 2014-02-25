@@ -27,8 +27,8 @@ if (simtype==2 or simtype==4) i.e. only for Gadget files
     1: linear interpolation
     2: higher order interpolation
 
-  **ptypes** (integer):
-    number of different particle types (default=1)
+  **ptypes** (integer, default=1):
+    number of different particle types  
 
   **numfiles** (integer, default=1):
     number of files containing one data set
@@ -118,7 +118,7 @@ if (simtype==0,1,5) (i.e. only for binary files)
  endif
 
 
-### Geometrical setup
+## Geometrical setup
  
 **minrad_pix** (float, default=1):
   minimum radius (in pixels) that a particle can have; smaller particles are
