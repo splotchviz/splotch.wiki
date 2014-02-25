@@ -10,7 +10,6 @@ INSTALLATION
 
 RUNNING SPLOTCH
 
-* In order to run Splotch on your data, you have to give it a proper parameter file, like that in attachment. Here you find an example for tabular data. Comments are included for understanding the different parameters... A full user guide would be necessary to understand all the available parameters, supported file formats etc... But it is not there yet. If you need help write me or one of the other developers an e-mail.
-* Finally, to run:
+* In order to run Splotch on your data, you have to give it a proper [[parameter file | Parameter File Description]]
 > ./Splotch5-yoursystem splotch_tab_100M.par (serial or OpenMP)
 > mpirun -np N ./Splotch5-yoursystem splotch_tab.par (MPI, N being the number of processors... Instead of mpirun you may have mpiexec, poe, aprun etc, depending on the system)
