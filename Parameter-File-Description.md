@@ -118,7 +118,7 @@ if (simtype==0,1,5) (i.e. only for binary files)
  endif
 
 
-## Geometrical setup
+### Geometrical setup
  
 **minrad_pix** (float, default=1):
   minimum radius (in pixels) that a particle can have; smaller particles are
@@ -251,7 +251,7 @@ visualization properties for particles of type <n>:
 **particle_mem_factor**  (integer, default=3)
   factor applied to particle sizes to allocate global memory
 
-_Rendering tile scheme parameters_
+Rendering tile scheme parameters:
 
 **tile_boundary_width**    (integer, default=8)
    width of the boundary around the image tile  
