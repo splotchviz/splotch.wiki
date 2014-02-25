@@ -47,38 +47,38 @@ if (simtype==2 or simtype==4) i.e. only for Gadget files
   **ptype\<n\>** (integer, n=[0..ptypes-1]):
     Gadget type of the nth kind of particles to render
 
-  **size_fix<n>** (float, n=[0..ptypes-1], default=0):
+  **size_fix\<n\>** (float, n=[0..ptypes-1], default=0):
     if >0, use this value as radius for particles of kind n
 
-  if (size_fix<n> == 0)
+  if (size_fix\<n\> == 0)
 
-  **size_label<n>** (string):
+  **size_label\<n\>** (string):
       name of the quantity to use for particle size (HSML is a good choice)
 
-  **size_present<n>** (integer):
+  **size_present\<n\>** (integer):
       bit-coded 2^ptype for which types this block contains data
 
   endif
 
-  **size_fac<n>** (float, default=1):
+  **size_fac\<n\>** (float, default=1):
     factor applied to particle sizes
 
-  **color_is_vector<n>** (bool, default=false):
+  **color_is_vector\<n\>** (bool, default=false):
     indicates if color is a vector or a scalar quantity
 
-  **color_label<n>** (string, default="XXXX"):
+  **color_label\<n\>** (string, default="XXXX"):
     label for block that contains particle color
 
-  **color_present<n>** (integer):
+  **color_present\<n\>** (integer):
     bit-coded 2^ptype for which types this block contains data
 
-  **color_fac<n>** (float, default=1):
+  **color_fac\<n\>** (float, default=1):
     factor to multiply color with
 
-  **intensity_label<n>** (string, default="XXXX"):
+  **intensity_label\<n\>** (string, default="XXXX"):
     label for block that contains particle intensity
 
-  **intensity_present<n>** (integer):
+  **intensity_present\<n\>** (integer):
     bit-coded 2^ptype for which types this block contains data
 
 endif
@@ -88,7 +88,7 @@ endif
   after reading
 
 
-if (simtype==0,1,5) (i.e. only for binary files)
+if (simtype==0,1,5)  i.e. only for binary files
 
   **num_columns** (integer):
     number of columns (case simtype = 0, i.e. tabular)
@@ -180,41 +180,41 @@ define z-coordinate range of particles to be visualized
     4: by size
   
 
-visualization properties for particles of type <n> :
+visualization properties for particles of type\<n\> :
 
-**color_log<n>** (bool, default=true):
+**color_log\<n\>** (bool, default=true):
   if true, apply the log10() function to the physical quantity
   associated to the color
 
-**color_asinh<n>** (bool, default=false):
+**color_asinh\<n\>** (bool, default=false):
   apply hyperbolic arcsine function to the physical quantity
   associated to the color
 
-**color_min<n>** (float, optional):
+**color_min\<n\>** (float, optional):
   if provided, use this as lower limit for the color values (after application
   of logarithm and/or asinh)
 
-**color_max<n>** (float, optional):
+**color_max\<n\>** (float, optional):
   if provided, use this as upper limit for the color values (after application
   of logarithm and/or asinh)
 
-**intensity_log<n>** (bool, default=true):
+**intensity_log\<n\>** (bool, default=true):
   if true, apply the log10 function to the intensity value
 
-**intensity_min<n>** (float, optional):
+**intensity_min\<n\>** (float, optional):
   if provided, use this as lower limit for the intensity values (after
   application of the logarithm)
 
-**intensity_max<n>** (float, optional):
+**intensity_max\<n\>** (float, optional):
   if provided, use this as upper limit for the intensity values (after
   application of the logarithm)
 
-**brightness<n>** (float, default=1):
+**brightness\<n\>** (float, default=1):
   multiplicative factor of the intensity
 
-**palette<n>** (string):
+**palette\<n\>** (string):
   name of the file containing the colormap
-  only used if color_is_vector<n> == false
+  only used if color_is_vector\<n\> == false
 
 
 ### Output Options
