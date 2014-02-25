@@ -246,6 +246,9 @@ visualization properties for particles of type\<n\> :
 **boost** (bool, default=false)
   enable booster: random subsample of the dataset  
 
+**quality_factor** (float, default=1.0)
+  percentage of particle to sample with the booster
+
  
 ### CUDA Setup
  
