@@ -44,7 +44,7 @@ if (simtype==2 or simtype==4) i.e. only for Gadget files
 
   endif
 
-  **ptype<n>** (integer, n=[0..ptypes-1]):
+  **ptype\<n\>** (integer, n=[0..ptypes-1]):
     Gadget type of the nth kind of particles to render
 
   **size_fix<n>** (float, n=[0..ptypes-1], default=0):
