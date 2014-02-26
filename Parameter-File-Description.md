@@ -34,12 +34,15 @@ if (simtype==0,1,5)  i.e. only for binary files
  number of column/block containing the following particle property:
  (-1 means that this property is missing in the input file or it is not to be read)
 
+    type (integer): index of the type
     x (integer): index of the x-coordinate
     y (integer): index of the y-coordinate
     z (integer): index of the z-coordinate
     r (integer): index of the smoothing length
     I (integer): index of the intensity
-
+    C1 (integer): index of the C1 value
+    C2 (integer, optional): index of the C2 value
+    C3 (integer, optional): index of the C3 value
 endif
 
 ### Parameters for Gadget files
