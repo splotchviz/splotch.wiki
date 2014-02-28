@@ -230,14 +230,15 @@ visualization properties for particles of type\<n\> :
 The first line of this file contains the list of the parameters whose value you want to change for each frame. The following lines contains the values of these parameters for the current frame. 
 
     Example: 3 frames with different camera positions
+
       camera_x camera_y camera_z
       250000.  250000.  550000.
       250000.  256279.  549734.
       250000.  262546.  549337.
  
-**scene_start** (integer): number of frame in the scene description file (i.e. line number - 1) from which starting the generation of the images.
+**scene_start** (integer, default=1): frame number in the scene description file (i.e. line number - 1) from which starting the generation of the images
 
-**scene_inc** (integer): incremental step for the images to be generated (e.g. scene_inc = 2 means to generate an image every two lines) 
+**scene_inc** (integer, default=1): incremental step for the images to be generated (e.g. scene_inc = 2 means to generate an image every two lines of the file) 
 
 ### Output Options
  
