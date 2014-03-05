@@ -12,7 +12,7 @@ In order to effectively visualize large datasets of particle data, like those co
 The main related publications, the up-to-date splotch source code release and a short "how-to" guide to install and use it are listed below:
 
 * [[Splotch: Visualizing Cosmological Simulations | http://arxiv.org/abs/0807.1742]]
-* [[High-Performance Astrophysical Visualization using Splotch | http://arxiv.org/abs/1004.1302]]
+* [[High-Performance Astrophysical Visualization using Splotch swsws | http://arxiv.org/abs/1004.1302]]
 * [[GPU Accelerated Particle Visualization with Splotch | http://arxiv.org/abs/1309.1114]]
 
 For a quick introduction to Splotch installation and usage, go to the [[How-to | Splotch-How-To]] page.
