@@ -7,7 +7,7 @@ In order to effectively visualize large datasets of particle data, like those co
 * Claudio Gheller (ETH-CSCS)
 * Martin Reineke (MPI Munich) 
 * Mel Krokos (University of Portsmouth)
-* Marzia Rivi (Oxford University) 
+* Marzia Rivi (University College London) 
 
 The main related publications, the up-to-date splotch source code release and a short "how-to" guide to install and use it are listed below:
 
