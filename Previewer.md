@@ -2,7 +2,8 @@
 Before building please ensure you have the OpenGL development libraries and the X11 development libraries installed, plus necessary compilers. Particular packages will vary depending on OS, on Ubuntu you can use xorg-dev and libgl1-mesa-dev, plus build- essential. For Mac install Xcode development tools.
 The previewer can be activated by uncommenting the appropriate option at the top of the makefile ( Makefile_pv ) , the rendering method can then be chosen further down. In the current build the previewer is already enabled, with the highest quality renderer chosen.
 There are various different renderers to choose from, depending on your hardware capabilities, further instructions as to renderer choice and capabilities are in the makefile as well as described in the renderer section of this document.
-To run Splotch with the previewer, run Splotch as usual but add the switch -pv to the command line. EG: “./Splotch5-mac myparameters.par -pv”
+To run Splotch with the previewer, run Splotch as usual but add the switch -pv to the command line. 
+Example: “_./Splotch5-mac myparameters.par -pv_”
 
 ### 2. Command System
 The command console for the application can be activated/deactivated using the hash key (#). An angle bracket prompt will appear near the bottom of the screen.
