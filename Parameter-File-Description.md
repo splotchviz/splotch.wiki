@@ -17,6 +17,9 @@
     10: Visivo
     11: Tipsy
     13: Ramses
+    14: bonsai
+    15: ascii
+    16: fits
 
  **swap_endian** (bool, defaul=false):
   if true, values read from binary input files are byte-swapped directly
@@ -44,6 +47,14 @@ if (simtype==0,1,5)  i.e. only for binary files
     C2 (integer, optional): index of the C2 value
     C3 (integer, optional): index of the C3 value
 endif
+
+if (simtype==16)  i.e. fits files, you can select a range of images (default is the full data_cube)
+
+  **cube_begin** (integer, optional):
+    number of the starting image slice 
+
+  **cube_end** (integer, optional):
+    number of the last image slice
 
 ### Parameters for Gadget files
 
