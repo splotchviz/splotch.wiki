@@ -17,9 +17,9 @@
     10: Visivo
     11: Tipsy
     13: Ramses
-    14: bonsai
+    14: Bonsai
     15: ascii
-    16: fits
+    16: Fits
 
  **swap_endian** (bool, defaul=false):
   if true, values read from binary input files are byte-swapped directly
