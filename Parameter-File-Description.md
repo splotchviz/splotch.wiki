@@ -236,7 +236,7 @@ visualization properties for particles of type\<n\> :
 
 ### Animation Options
 
-**scene_file** (string): name of the input text file containing scene description.
+**geometry_file** (string): name of the input text file containing scene description.
 
 The first line of this file contains the list of the parameters whose value you want to change for each frame. The following lines contains the values of these parameters for the current frame. 
 
