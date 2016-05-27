@@ -285,6 +285,10 @@ The first line of this file contains the list of the parameters whose value you 
 **gpu_info**    (bool, default=true)
   if true, print detailed information about GPUs
 
+**tasks_per_node** (integer, default=1)
+  number of GPUs available per node
+  They must be used by different MPI tasks 
+
 **particle_mem_factor**  (integer, default=3)
   factor applied to particle sizes to allocate global memory
 
