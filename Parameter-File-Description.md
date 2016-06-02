@@ -145,15 +145,15 @@ if color_is_vector, the following properties correspond to RGB color of the part
 **projection** (bool, default=true):
   enables perspective projection
 
-**geometry_file** (string, default=" "):
-  name of the geometry file, if any
+**scene_file** (string, default=" "):
+  name of the scene file, if any (see animation options below)
 
 if (geometry_file!=" ")
 
-**geometry_start** (integer, default=0):
-    first line in the geometry file that should be used
+**scene_file** (integer, default=0):
+    first line in the scene file that should be used
 
-**geometry_incr** (integer, default=1):
+**scene_file** (integer, default=1):
     distance of two consecutive lines to be used
 
 else
@@ -236,7 +236,7 @@ visualization properties for particles of type\<n\> :
 
 ### Animation Options
 
-**geometry_file** (string): name of the input text file containing scene description.
+**scene_file** (string): name of the input text file containing scene description.
 
 The first line of this file contains the list of the parameters whose value you want to change for each frame. The following lines contains the values of these parameters for the current frame. 
 
