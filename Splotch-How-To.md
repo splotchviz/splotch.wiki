@@ -1,10 +1,11 @@
 A very short overview on how to install and use SPLOTCH.
 
 INSTALLATION
-* enter the splotch directory and edit the Makefile;
-* customize the Makefile according to your system. Look at the example systems that are already in the file, and adapt one of them to your environment;
+* Enter the splotch directory and edit the Makefile;
+* Customize the Makefile according to your system. Look at the example systems that are already in the file, and adapt one of them to your environment;
 * Usually, if you are on a Linux system, you can use directly SYSTYPE="generic", already there. If you uncomment the line  "OMP =-fopenmp", you compile with OpenMP on, and your final executable is already ready to run parallel on a shared memory machine.
 * If instead you want to use MPI, uncomment, at the beginning of the Makefile, the line "OPT += -DUSE_MPI". Then you have to specify all the options needed to find the MPI stuff (usually, if you are on a supercomputer, you just need to provide the MPI alias to the C++ compiler, e.g. mpcc or mpicc).
+* Similarly if you want to use the CUDA or MIC version, uncomment the related options at the beginning of the Makefile
 * Save the Makefile and run the make command.
 
 RUNNING SPLOTCH
