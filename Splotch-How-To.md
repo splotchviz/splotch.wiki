@@ -1,7 +1,6 @@
 A very short overview on how to install and use SPLOTCH.
 
 INSTALLATION
-* download the tar file and untar it;
 * enter the splotch directory and edit the Makefile;
 * customize the Makefile according to your system. Look at the example systems that are already in the file, and adapt one of them to your environment;
 * Usually, if you are on a Linux system, you can use directly SYSTYPE="generic", already there. If you uncomment the line  "OMP =-fopenmp", you compile with OpenMP on, and your final executable is already ready to run parallel on a shared memory machine.
