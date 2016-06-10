@@ -17,3 +17,7 @@ In order to run Splotch on your data, you have to give it a proper [[parameter f
 `mpirun -np N ./Splotch5-yoursystem splotch_tab.par` (MPI) 
 
 N being the number of processors... Instead of mpirun you may have mpiexec, poe, aprun etc, depending on the system)
+
+CUDA VERSION
+
+Currently it works assuming 1 GPU per node. In order to run the MPI+CUDA version with more GPUs per node, each MPI task must be binded to a different GPU in the submission script.
