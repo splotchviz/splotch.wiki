@@ -288,7 +288,7 @@ The first line of this file contains the list of the parameters whose value you 
 **particle_mem_factor**  (integer, default=3)
   factor applied to particle sizes to allocate global memory
 
-Rendering tile scheme parameters:
+Rendering tile scheme parameters (not used anymore):
 
 **tile_boundary_width**    (integer, default=8)
    width of the boundary around the image tile  
