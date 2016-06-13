@@ -14,6 +14,7 @@ The main related publications, the up-to-date splotch source code release and a 
 * [[Splotch: Visualizing Cosmological Simulations, New Journal of Physics 10 (2008) 125006 | http://arxiv.org/abs/0807.1742]]
 * [[High-Performance Astrophysical Visualization using Splotch, Procedia Computer Science 1 (2010) 1775–1784 | http://arxiv.org/abs/1004.1302]]
 * [[GPU Accelerated Particle Visualization with Splotch, Astronomy and Computing 5 (2014) 9-18| http://arxiv.org/abs/1309.1114]]
+* [[Accelerated 3D visualization of mock galaxy catalogues for the Dark Energy Survey, ADASS XXV | https://www.researchgate.net/publication/284440614_Accelerated_3D_visualization_of_mock_galaxy_catalogues_for_the_Dark_Energy_Survey]]
 * Splotch: porting and optimizing for the Xeon Phi, International Journal of High Performance Computing Applications, to appear
 
 For a quick introduction to Splotch installation and usage, go to the [[How-to | Splotch-How-To]] page.
