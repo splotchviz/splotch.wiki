@@ -17,5 +17,6 @@ The main related publications, the up-to-date splotch source code release and a 
 * [[Accelerated 3D visualization of mock galaxy catalogues for the Dark Energy Survey, ADASS XXV (2015) | https://www.researchgate.net/publication/284440614_Accelerated_3D_visualization_of_mock_galaxy_catalogues_for_the_Dark_Energy_Survey]]
 * [[Accelerated Distributed Visualisation in the Theoretical Astrophysical Observatory (TAO), ADASS XXVI (2016) | http://www.adass2016.inaf.it/index.php/participants-all/4-poster/226-ayling-elliott]]
 * [[Splotch: porting and optimizing for the Xeon Phi, International Journal of High Performance Computing Applications (2016) | http://arxiv.org/pdf/1606.04427.pdf ]]
+* [[Interactive 3D Visualization for Theoretical Virtual Observatories, Monthly Notices of the Royal Astronomical Society (2018) | https://academic.oup.com/mnras/article-abstract/477/2/1495/4962400?redirectedFrom=fulltext ]]
 
 For a quick introduction to Splotch installation and usage, go to the [[How-to | Splotch-How-To]] page.
