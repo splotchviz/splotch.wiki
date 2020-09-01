@@ -9,7 +9,7 @@ In order to effectively visualize large datasets of particle data, like those co
 * Mel Krokos (University of Portsmouth)
 * Marzia Rivi (University College London) 
 
-The main related publications, the up-to-date splotch source code release and a short "how-to" guide to install and use it are listed below:
+Related publications, all up-to-date splotch source code releases and a short "how-to" guide to install and use the software are listed below:
 
 * [[Splotch: Visualizing Cosmological Simulations, New Journal of Physics (2008) | http://arxiv.org/abs/0807.1742]]
 * [[High-Performance Astrophysical Visualization using Splotch, Procedia Computer Science (2010) | http://arxiv.org/abs/1004.1302]]
