@@ -11,12 +11,12 @@ In order to effectively visualize large datasets of particle data, like those co
 
 The main related publications, the up-to-date splotch source code release and a short "how-to" guide to install and use it are listed below:
 
-* [[Splotch: Visualizing Cosmological Simulations, New Journal of Physics 10 (2008) 125006 | http://arxiv.org/abs/0807.1742]]
-* [[High-Performance Astrophysical Visualization using Splotch, Procedia Computer Science 1 (2010) 1775–1784 | http://arxiv.org/abs/1004.1302]]
-* [[GPU Accelerated Particle Visualization with Splotch, Astronomy and Computing 5 (2014) 9-18| http://arxiv.org/abs/1309.1114]]
-* [[Accelerated 3D visualization of mock galaxy catalogues for the Dark Energy Survey, ADASS XXV (2015) | https://www.researchgate.net/publication/284440614_Accelerated_3D_visualization_of_mock_galaxy_catalogues_for_the_Dark_Energy_Survey]]
+* [[Splotch: Visualizing Cosmological Simulations, New Journal of Physics (2008) | http://arxiv.org/abs/0807.1742]]
+* [[High-Performance Astrophysical Visualization using Splotch, Procedia Computer Science (2010) | http://arxiv.org/abs/1004.1302]]
+* [[GPU Accelerated Particle Visualization with Splotch, Astronomy and Computing (2014) | http://arxiv.org/abs/1309.1114]]
+* [[Accelerated 3D Visualization of Mock Galaxy Catalogues for the Dark Energy Survey, ADASS XXV (2015) | https://www.researchgate.net/publication/284440614_Accelerated_3D_visualization_of_mock_galaxy_catalogues_for_the_Dark_Energy_Survey]]
 * [[Accelerated Distributed Visualisation in the Theoretical Astrophysical Observatory (TAO), ADASS XXVI (2016) | http://www.adass2016.inaf.it/index.php/participants-all/4-poster/226-ayling-elliott]]
-* [[Splotch: porting and optimizing for the Xeon Phi, International Journal of High Performance Computing Applications (2016) | http://arxiv.org/pdf/1606.04427.pdf ]]
+* [[Splotch: Porting and Optimizing for the Xeon Phi, International Journal of High Performance Computing Applications (2016) | http://arxiv.org/pdf/1606.04427.pdf ]]
 * [[Interactive 3D Visualization for Theoretical Virtual Observatories, Monthly Notices of the Royal Astronomical Society (2018) | https://academic.oup.com/mnras/article-abstract/477/2/1495/4962400?redirectedFrom=fulltext ]]
 
 For a quick introduction to Splotch installation and usage, go to the [[How-to | Splotch-How-To]] page.
