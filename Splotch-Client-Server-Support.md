@@ -11,12 +11,9 @@ The key feature of this client is that it is thin, there is minimal processing h
 as possible is relegated to the high-performance server. Communication is handled via the WebSocket protocol. A primary WebSocket
 provides two-way binary streaming for images and high-frequency events (mouse and keyboard), and a secondary WebSocket provides
 text-based JSON request-response message passing (for RPC calls). The rendering server and interaction client both act as simultaneous RPC client–servers, i.e. on either end of communication RPC requests can be both sent and received. These are
-formatted in a simple and portable manner through the JSON-RPC protocol.16 The structure of the SPLOTCH client–server implementation
-allows a thin web client to be embedded in a web service,
-connecting a web-based user (e.g. the TAO service) to an interactive
-visualization environment.
-Alternatively the user can run both client and server on their
-laptop or a desktop with or without GPU for local visualization of
-smaller data sets that do not necessitate a high-performance system.
+formatted in a simple and portable manner through the JSON-RPC protocol.
 
-Build and running instructions will be added here.
+The structure of the Splotch client–server implementation allows a thin web client to be embedded in a web service, connecting a web-based user to an interactive visualisation environment. Alternatively the user can run both client and server on their
+laptop or a desktop with or without GPU for local visualisation of smaller data sets that do not necessitate a high-performance system.
+
+Build and running instructions for the experimental client-server mode will be added here.
