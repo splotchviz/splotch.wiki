@@ -3,7 +3,7 @@
 * [Getting Started][howto]
 * [Parameter File Description][paramfile]
 * [Client Server Mode][clientserver]
-* [Splotch Highlights] [highlights]
+* [Splotch Highlights][highlights]
 
 [home]: https://github.com/splotchviz/splotch/wiki/Home
 [howto]: https://github.com/splotchviz/splotch/wiki/Splotch-How-To
