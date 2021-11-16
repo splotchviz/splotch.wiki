@@ -21,4 +21,4 @@ Related publications, and all up-to-date splotch source code releases together w
 * [[Splotch: Porting and Optimizing for the Xeon Phi, International Journal of High Performance Computing Applications (2016) | http://arxiv.org/pdf/1606.04427.pdf ]]
 * [[Interactive 3D Visualization for Theoretical Virtual Observatories, Monthly Notices of the Royal Astronomical Society (2018) | https://academic.oup.com/mnras/article-abstract/477/2/1495/4962400?redirectedFrom=fulltext ]]
 
-For a quick introduction to Splotch installation and usage, go to the [[Getting Started | gettingstarted]] page.
+For a quick introduction to Splotch installation and usage, go to the [[Getting Started | Getting-Started]] page.
