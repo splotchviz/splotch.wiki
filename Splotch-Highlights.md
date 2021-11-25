@@ -18,11 +18,9 @@ Credits
 --> Credits of researchers produced the visualisation
 
 
+**GigaERIS**
 
-
-**Klaus Simulation**
-
-Description of Datasets:
+Description of Dataset:
 --> A few lines describing the dataset
 
 Splotch Parameters
@@ -34,15 +32,6 @@ Outcomes
 Credits
 --> Credits of researchers produced the visualisation
 
-M83 Visualisation
-Description of Datasets:
---> A few lines describing the dataset
 
-Splotch Parameters
---> A few lines describing the setting of Splotch parameters for visualisation
 
-Outcomes
---> A few images and video of the visualisation
 
-Credits
---> Credits of researchers produced the visualisation
