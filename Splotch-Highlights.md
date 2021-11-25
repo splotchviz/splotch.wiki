@@ -16,7 +16,9 @@ Outcomes
 Credits
 --> Credits of researchers produced the visualisation
 
-Klaus Simulation
+
+**Klaus Simulation**
+
 Description of Datasets:
 --> A few lines describing the dataset
 
