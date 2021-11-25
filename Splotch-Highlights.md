@@ -7,10 +7,13 @@ Splotch has been successfully deployed in several astrophysical areas so far for
 
 Description of Dataset:
 --> A few lines describing the dataset
+
 Splotch Parameters
 --> A few lines describing the setting of Splotch parameters for visualisation
+
 Outcomes
 --> A few images and video of the visualisation
+
 Credits
 --> Credits of researchers produced the visualisation
 
