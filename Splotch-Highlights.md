@@ -15,8 +15,8 @@ Outcomes
 
 Credits
 --> Credits of researchers produced the visualisation
-
-**GigaERIS**
+<br><br>
+**Klaus Simulation**
 
 Description of Dataset:
 --> A few lines describing the dataset
