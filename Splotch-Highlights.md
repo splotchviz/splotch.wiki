@@ -1,6 +1,8 @@
-# What Splotch Can Do
+What Can I Do with Splotch?
 
-Splotch has been successfully deployed in a number of astrophysical contexts for production of very high quality images, animations and 3D movies of particle-based datasets. The strength of Splotch is support for very-large datasets (e.g. the simulation of large scale structures, see below left
+Splotch has been successfully deployed in several astrophysical contexts so far, e.g. for galaxy clusters and large scale structure of the universe simulations, for modified gravity models but also 3D modelling and visualisation of galaxies. The strength of Splotch is support for large datasets, very-high resolution imagery and high quality renderings.
+
+for production of very high quality images, animations and 3D movies of particle-based datasets. The strength of Splotch is support for large datasets, rich resolution images and high quality renderings. (e.g. the simulation of large scale structures, see below left
 and right, contains 50003 particles - an overall dataset size of 1.5 TBs), very-high resolution images (e.g. images up to
 320002 pixels have been produced) and high-quality renderings (e.g. the 3D models of observed galaxies, see bottom
 right).Splotch has been deployed in a number of research contexts, here we show a few flagship applications 
