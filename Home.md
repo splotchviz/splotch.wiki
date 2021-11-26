@@ -5,7 +5,7 @@ Splotch is an open source TRL 6 scientific visualisation software package writte
 The Splotch development team is composed by:
 
 * Klaus Dolag (Munich Astronomical Observatory) 
-* Tim Dykes (University of Portsmouth)
+* Tim Dykes (HPE HPC/AI EMEA Research Lab)
 * Claudio Gheller (ETH-CSCS)
 * Martin Reineke (MPI Munich) 
 * Mel Krokos (University of Portsmouth)
