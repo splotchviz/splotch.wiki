@@ -6,7 +6,7 @@ The Splotch development team is composed by:
 
 * Klaus Dolag (Munich Astronomical Observatory) 
 * Tim Dykes (HPE HPC/AI EMEA Research Lab)
-* Claudio Gheller (ETH-CSCS)
+* Claudio Gheller (Institute of Radioastronomy, INAF)
 * Martin Reineke (MPI Munich) 
 * Mel Krokos (University of Portsmouth)
 * Marzia Rivi (University College London) 
