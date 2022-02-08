@@ -39,6 +39,9 @@ In this visualisation, five particle species are rendered, corresponding to the 
 
 ### Outcomes
 
+![m831](https://user-images.githubusercontent.com/36240171/152992826-1854afe6-8372-4682-a1b7-e45759b7aa49.png)
+
+![m832](https://user-images.githubusercontent.com/36240171/152992827-62d33ea1-3f01-4a20-a919-668ea874bc5c.png)
 
 The visualisations were produced through a collaboration including Tim Dykes (HPE), Claudio Gheller (INAF-IRA), Baerbel Koribalski (ATNF-CSIRO), Klaus Dolag (MPA Garching), and Mel Krokos (University of Portsmouth).
 
